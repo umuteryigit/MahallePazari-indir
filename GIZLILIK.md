@@ -1,0 +1,25 @@
+# Mahalle Pazarı gizlilik politikası
+
+Son güncelleme: 25 Aralık 2026
+
+Mahalle Pazarı hesap açmadan da oynanır. Köyünün kaydı telefonunda durur.
+
+## Çevrimiçi hesap açarsan neler saklanır
+- Oyuncu numaran, arkadaş kodun ve oyundaki adın
+- Kullanıcı adınla giriş yapıyorsan kullanıcı adın ve şifren (şifreyi Unity saklar, biz göremeyiz)
+- Google ile giriş yapıyorsan Google hesap numaran
+- Arkadaş listen, isteklerin ve engellediklerin
+- Köy sıfırlama sayın ve oyunda kazandığın para (sıralama için)
+
+## Google ile giriş
+Google, telefonuna bir giriş belgesi verir. Bu belgede adın, e-posta adresin ve profil resmin bulunabilir. Oyun belgeyi yalnızca seni tanıması için Unity'ye iletir. Oyun e-postanı ekranda göstermez, kendi tablolarına yazmaz ve sana e-posta göndermez.
+
+## Kim görür
+Diğer oyuncular sıralamada oyundaki adını, köy sıfırlama sayını ve paranı görür.
+
+Çevrimiçi hizmeti Unity Gaming Services sağlar: https://unity.com/legal/privacy-policy
+
+Bilgilerini satmayız ve reklam için kullanmayız.
+
+## Hesabını silmek
+Hesabının silinmesini istersen Google giriş ekranında görünen destek adresine oyuncu kodunla yaz.

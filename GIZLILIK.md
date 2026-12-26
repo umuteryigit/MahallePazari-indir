@@ -1,6 +1,6 @@
 # Mahalle Pazarı gizlilik politikası
 
-Son güncelleme: 25 Aralık 2026
+Son güncelleme: 26 Aralık 2026
 
 Mahalle Pazarı hesap açmadan da oynanır. Köyünün kaydı telefonunda durur.
 
@@ -10,12 +10,16 @@ Mahalle Pazarı hesap açmadan da oynanır. Köyünün kaydı telefonunda durur.
 - Google ile giriş yapıyorsan Google hesap numaran
 - Arkadaş listen, isteklerin ve engellediklerin
 - Köy sıfırlama sayın ve oyunda kazandığın para (sıralama için)
+- Arkadaşlarınla ve birliğinle alıp verdiğin hediyeler, yardım isteklerin ve sana gelen yardımlar
+- Oyuncu pazarındaki tezgâhların, alışverişlerin ve pazar jetonların
+- Üyesi olduğun birlik, o hafta yaptığın katkı ve bunun için köyünün satış, hasat ve sipariş sayıları
 
 ## Google ile giriş
 Google, telefonuna bir giriş belgesi verir. Bu belgede adın, e-posta adresin ve profil resmin bulunabilir. Oyun belgeyi yalnızca seni tanıması için Unity'ye iletir. Oyun e-postanı ekranda göstermez, kendi tablolarına yazmaz ve sana e-posta göndermez.
 
 ## Kim görür
 Diğer oyuncular sıralamada oyundaki adını, köy sıfırlama sayını ve paranı görür.
+Pazarda bir şey satarsan alıcılar oyundaki adını görür. Bir birliğe katılırsan üyeler oyundaki adını, haftalık katkını ve yardım isteğini görür. Birliğin adını, armasını ve üye sayısını herkes görür.
 
 Çevrimiçi hizmeti Unity Gaming Services sağlar: https://unity.com/legal/privacy-policy
 

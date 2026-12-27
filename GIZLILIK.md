@@ -1,8 +1,8 @@
-# Mahalle Pazarı gizlilik politikası
+# Stallville gizlilik politikası
 
-Son güncelleme: 26 Aralık 2026
+Son güncelleme: 27 Aralık 2026
 
-Mahalle Pazarı hesap açmadan da oynanır. Köyünün kaydı telefonunda durur.
+Stallville (eski adıyla Mahalle Pazarı) hesap açmadan da oynanır. Köyünün kaydı telefonunda durur.
 
 ## Çevrimiçi hesap açarsan neler saklanır
 - Oyuncu numaran, arkadaş kodun ve oyundaki adın
@@ -11,7 +11,7 @@ Mahalle Pazarı hesap açmadan da oynanır. Köyünün kaydı telefonunda durur.
 - Arkadaş listen, isteklerin ve engellediklerin
 - Köy sıfırlama sayın ve oyunda kazandığın para (sıralama için)
 - Arkadaşlarınla ve birliğinle alıp verdiğin hediyeler, yardım isteklerin ve sana gelen yardımlar
-- Oyuncu pazarındaki tezgâhların, alışverişlerin ve pazar jetonların
+- Oyuncu pazarındaki tezgâhların ve alışverişlerin; pazarda harcadığın ve kazandığın elmasların toplamı, aldığın ve sattığın eşyaların sayıları
 - Üyesi olduğun birlik, o hafta yaptığın katkı ve bunun için köyünün satış, hasat ve sipariş sayıları
 
 ## Google ile giriş

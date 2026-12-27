@@ -1,2 +1,2 @@
 # MahallePazari-indir
-Mahalle Pazari - indirilebilir surumler (APK). Obtainium ile guncellenir.
+Stallville (eski adiyla Mahalle Pazari) - indirilebilir surumler (APK). Obtainium ile guncellenir.

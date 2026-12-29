@@ -1,6 +1,6 @@
 # Stallville gizlilik politikası
 
-Son güncelleme: 27 Aralık 2026
+Son güncelleme: 29 Aralık 2026
 
 Stallville (eski adıyla Mahalle Pazarı) hesap açmadan da oynanır. Köyünün kaydı telefonunda durur.
 
@@ -12,6 +12,7 @@ Stallville (eski adıyla Mahalle Pazarı) hesap açmadan da oynanır. Köyünün
 - Köy sıfırlama sayın ve oyunda kazandığın para (sıralama için)
 - Arkadaşlarınla ve birliğinle alıp verdiğin hediyeler, yardım isteklerin ve sana gelen yardımlar
 - Oyuncu pazarındaki tezgâhların ve alışverişlerin; pazarda harcadığın ve kazandığın elmasların toplamı, aldığın ve sattığın eşyaların sayıları
+- Arkadaşın varsa köyünün son hali (tarlalar, binalar, süsler, seviye ve oyundaki ilerlemen); kasandaki para ve elmasın gönderilmez
 - Üyesi olduğun birlik, o hafta yaptığın katkı ve bunun için köyünün satış, hasat ve sipariş sayıları
 
 ## Google ile giriş
@@ -19,6 +20,7 @@ Google, telefonuna bir giriş belgesi verir. Bu belgede adın, e-posta adresin v
 
 ## Kim görür
 Diğer oyuncular sıralamada oyundaki adını, köy sıfırlama sayını ve paranı görür.
+Arkadaşların köyüne bakabilir; yalnızca bakarlar, hiçbir şeyi değiştiremezler. Arkadaşlıktan çıkardığın kişi artık göremez.
 Pazarda bir şey satarsan alıcılar oyundaki adını görür. Bir birliğe katılırsan üyeler oyundaki adını, haftalık katkını ve yardım isteğini görür. Birliğin adını, armasını ve üye sayısını herkes görür.
 
 Çevrimiçi hizmeti Unity Gaming Services sağlar: https://unity.com/legal/privacy-policy
